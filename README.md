@@ -1,0 +1,2 @@
+# Awesome-Secret-Credential-Scanning
+
